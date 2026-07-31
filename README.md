@@ -19,7 +19,7 @@ An interactive HR analytics dashboard built to help leadership track workforce p
 ## 📊 Dashboard Sections
 
 ### 1. Location Summary & Top Earners
-![Location Summary](C:\Users\prime pc\Pictures\dashboard 6.JPG
+![Location Summary] <div "C:\Users\prime pc\Pictures\dashboard 6.JPG">
 
 Breaks down headcount, average tenure, median salary, and remote eligibility by location (Islamabad, Karachi, Remote, Lahore, Faisalabad), alongside the top 10 highest-paid employees across departments.
 
